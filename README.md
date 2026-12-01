@@ -1,4 +1,3 @@
-
 # CyberRAG
 
 Assistente inteligente para consulta de documentação de
@@ -54,9 +53,12 @@ e gerar respostas contextualizadas nos experimentos.
 3. Aguarde o carregamento dos modelos.
 4. Realize suas próprias consultas.
 
-## Autor
+## Colaboradores
 
-Murillo
+Murillo Henrico Wagner Gonçalves
+Leonardo Inácio Esteves Freire Pimentel
+Alisson Souza Ribeiro
+Giovanni Pascuotte
 
 Projeto acadêmico desenvolvido para demonstrar
 a aplicação de Retrieval-Augmented Generation em Python.
