@@ -56,7 +56,7 @@ e gerar respostas contextualizadas nos experimentos.
 ## Colaboradores
 
 Murillo Henrico Wagner Gonçalves
-Leonardo Inácio Esteves Freire Pimentel
+Leonardo Ignacio Esteves Freire Pimentel
 Alisson Souza Ribeiro
 Giovanni Pascuotte
 
