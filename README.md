@@ -56,7 +56,9 @@ e gerar respostas contextualizadas nos experimentos.
 ## Colaboradores
 
 Murillo Henrico Wagner Gonçalves
+
 Leonardo Ignacio Esteves Freire Pimentel
+
 Alisson Souza Ribeiro
 
 Projeto acadêmico desenvolvido para demonstrar
