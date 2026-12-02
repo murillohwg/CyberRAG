@@ -58,7 +58,6 @@ e gerar respostas contextualizadas nos experimentos.
 Murillo Henrico Wagner Gonçalves
 Leonardo Ignacio Esteves Freire Pimentel
 Alisson Souza Ribeiro
-Giovanni Pascuotte
 
 Projeto acadêmico desenvolvido para demonstrar
 a aplicação de Retrieval-Augmented Generation em Python.
